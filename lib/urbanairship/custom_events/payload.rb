@@ -71,7 +71,7 @@ module Urbanairship
       # Validators
       # ------------------------------------------------------------------------
 
-      NAME_REGEX = /^[a-z0-9_\-]+$/
+      NAME_REGEX = /\A[a-z0-9_\-]+\z/
       def validates_name_format(name)
         return if name =~ NAME_REGEX
 

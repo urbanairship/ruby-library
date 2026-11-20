@@ -1,3 +1,8 @@
+## 10.0.3
+
+- Fixes UUID, device token, and custom event name validation to reject multi-line strings, closing a path to CVE-2026-132825 on unpatched Ruby versions
+- Updates tested Ruby versions to the latest 3.3 and 3.4 patch releases
+
 ## 10.0.2
 
 - Updates JWT dependency to < 4.0

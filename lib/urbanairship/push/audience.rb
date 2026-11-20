@@ -6,8 +6,11 @@ module Urbanairship
   module Push
     module Audience
       include Urbanairship::Common
-      UUID_PATTERN = /^\h{8}-\h{4}-\h{4}-\h{4}-\h{12}$/
-      DEVICE_TOKEN_PATTERN = /^\h{64}$/
+      # \A and \Z anchor the whole string; ^ and $ match per line, which let
+      # multi-line input past validation. \Z still tolerates one trailing
+      # newline, which the callers strip.
+      UUID_PATTERN = /\A\h{8}-\h{4}-\h{4}-\h{4}-\h{12}\Z/
+      DEVICE_TOKEN_PATTERN = /\A\h{64}\Z/
       DATE_TERMS = %i(minutes hours days weeks months years)
 
 
