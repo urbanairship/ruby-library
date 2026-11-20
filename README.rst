@@ -13,8 +13,8 @@ Requirements
 
 We officially support the following Ruby versions::
 
-   3.3.7
-   3.4.2
+   3.3
+   3.4
 
 Newer 3.x versions should work as well.
 
